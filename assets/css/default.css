@@ -1,0 +1,198 @@
+:root {
+    --color-primary: #8A1538;
+    --color-secondary: #EBC48B;
+    --color-primary-transperant: #FFF3E1;
+    --color-primary-transperant-2: #8A153830;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    height: max-content;
+    outline: none;
+}
+
+hr {
+    margin: 0;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 50px;
+    }
+}
+
+header p {
+    margin: 0;
+}
+
+button {
+    border: none;
+}
+
+.bricolage-grotesque-font {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.dm-sans-font {
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.inner-max-width {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.btn-custom-primary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: max-content;
+    max-width: max-content;
+    background-color: var(--color-primary);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-size: 19px;
+    position: relative;
+    transform: rotate(-4deg);
+    transition: 0.6s;
+    text-decoration: none;
+}
+
+.btn-custom-primary:hover {
+    transform: rotate(0deg);
+}
+
+.btn-custom-primary:hover .back {
+    transform: rotate(0deg);
+}
+
+.btn-custom-primary > div {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.btn-custom-primary > div.front {
+    background-color: var(--color-primary);
+    border-radius: 8px;
+}
+
+.btn-custom-primary > div.back {
+    background-color: var(--color-secondary);
+    transform: rotate(4deg);
+    border-radius: 8px;
+    transition: 0.6s;
+}
+
+.btn-custom-primary > i {
+    font-size: 28px;
+    z-index: 9;
+    position: relative;
+}
+
+.btn-custom-primary > span {
+    z-index: 9;
+    position: relative;
+}
+
+.bg-custom-primary {
+    background-color: var(--color-primary);
+}
+
+.bg-custom-primary-transperant {
+    background-color: var(--color-primary-transperant);
+}
+
+.bg-custom-secondary {
+    background-color: var(--color-secondary);
+}
+
+.text-color-primary {
+    color: var(--color-primary);
+}
+
+.text-base {
+    font-size: 18px;
+}
+
+.text-sm {
+    font-size: 14px;
+}
+
+.rounded-sm {
+    border-radius: 8px;
+}
+
+.px-custom-sm {
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+.py-custom-sm {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.px-custom-md {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.py-custom-md {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+    100% {
+        transform: translateY(0);;
+    }
+}
+
+@keyframes popentry {
+    from {
+        transform: scale(0.95);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.whatsapp-float-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    text-decoration: none;
+    height: 60px;
+    border-radius: 50%;
+    background: #2FAF60;
+    color: white;
+    position: fixed;
+    top: 100px;
+    right: 30px;
+    box-shadow: 0 0 20px #2FAF6040;
+    z-index: 999;
+    font-size: 30px;
+}

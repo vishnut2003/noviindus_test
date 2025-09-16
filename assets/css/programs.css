@@ -1,0 +1,83 @@
+.programs-section {
+    position: relative;
+}
+
+.programs-section>h2 {
+    font-size: 42px;
+    color: #655945;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.programs-section > button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    color: var(--color-primary);
+    z-index: 999;
+}
+
+.programs-section > button.next {
+    right: 60px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+.programs-section > button.prev {
+    left: 60px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+.programs-section>h2>span {
+    font-weight: 800;
+}
+
+.programs-section>div.scroller {
+    width: 100%;
+    overflow: hidden;
+}
+
+.programs-section>div.scroller>div {
+    display: flex;
+    width: 100%;
+}
+
+.programs-section>div.scroller>div>div.outer {
+    flex: 0 0 33.33%;
+    width: 33.33%;
+    padding: 15px;
+}
+
+@media (max-width: 500px) {
+    .programs-section>div.scroller>div>div.outer {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+}
+
+.programs-section>div.scroller>div>div.outer>div.inner {
+    display: flex;
+    gap: 15px;
+    background-color: var(--color-primary-transperant);
+    color: var(--color-primary);
+    padding: 25px;
+}
+
+.programs-section>div.scroller>div>div.outer>div.inner>div:last-child {
+    width: 40%;
+}
+
+.programs-section>div.scroller>div>div.outer>div.inner>div>img {
+    width: 100%;
+}
+
+.programs-section>div.scroller>div>div.outer>div.inner h3 {
+    font-size: 24px;
+    font-weight: 800;
+}
+.programs-section>div.scroller>div>div.outer>div.inner p {
+    font-weight: 400;
+    font-size: 17;
+}

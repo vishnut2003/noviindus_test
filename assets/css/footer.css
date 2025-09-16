@@ -1,0 +1,125 @@
+footer {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-widget {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 15px 30px;
+}
+
+.footer-widget a {
+    color: white;
+}
+
+.footer-widget p {
+    margin: 0;
+}
+
+.footer-widget > .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+@media (max-width: 500px) {
+    .footer-widget > .inner {
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+
+.footer-widget > .inner > .right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border-bottom: 1px solid #ffffff20;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-content > .right {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-content > div.left {
+    width: 50%;
+}
+
+.footer-content > .right > div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.footer-content > div.right {
+    max-width: 100%;
+    width: 100%;
+}
+
+.footer-content > .right > div h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.footer-content > .right > div ul {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-content > .right .clo-3 {
+    width: 150%;
+}
+
+.footer-content > .right .clo-3 > div {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-content > .right .clo-3 > div > img {
+    width: 100%;
+}
+
+@media (max-width: 500px) {
+    .footer-widget {
+        padding: 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-content > .right {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-content > .right .clo-3 > div {
+        flex-direction: column;
+    }
+
+    .footer-content > .right .clo-3 > div > img {
+        width: 50%;
+    }
+
+    .footer-content > .right .clo-3 {
+        width: 100%;
+    }
+}

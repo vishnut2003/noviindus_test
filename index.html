@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Fonts bricolage-grotesque -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+
+    <!-- Fonts DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/default.css">
+    <link rel="stylesheet" href="./assets/css/header.css">
+    <link rel="stylesheet" href="./assets/css/hero-section.css">
+    <link rel="stylesheet" href="./assets/css/about-section.css">
+    <link rel="stylesheet" href="./assets/css/map-section.css">
+    <link rel="stylesheet" href="./assets/css/youtube-section.css">
+    <link rel="stylesheet" href="./assets/css/faq-section.css">
+    <link rel="stylesheet" href="./assets/css/programs.css">
+    <link rel="stylesheet" href="./assets/css/subjects-section.css">
+    <link rel="stylesheet" href="./assets/css/master-section.css">
+    <link rel="stylesheet" href="./assets/css/testimonial.css">
+    <link rel="stylesheet" href="./assets/css/footer.css">
+    <link rel="stylesheet" href="./assets/css/popup.css">
+
+    <!-- Remix Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+        integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="dm-sans-font">
+
+    <!-- Header START -->
+    <header class="w-100 bg-custom-primary text-white px-4 py-3">
+        <div class="inner-max-width mx-auto d-flex align-items-center justify-content-between">
+            <div class="d-flex justify-content-start align-items-center gap-2">
+                <img src="./assets/images/logo.png" alt="Logo">
+                <p class="bricolage-grotesque-font fs-3 fw-bold">Educare</p>
+            </div>
+
+            <div>
+                <button class="mobile-menu-toggle" style="
+                        transform: rotate(180deg);
+                    " onclick="openMobileMenu()">
+                    <i class="ri-bar-chart-horizontal-line"></i>
+                </button>
+                <ul class="list-unstyled nav-menu m-0 text-base for-mobile-menu">
+                    <li>
+                        <a href="#" class="text-white text-decoration-none">About us</a>
+                    </li>
+                    <li class="position-relative submenu-trigger">
+                        <a href="#" class="text-white text-decoration-none">
+                            <span>Courses</span>
+                            <i class="ri-arrow-down-s-line" style="position: relative; top: 1px;"></i>
+                        </a>
+
+                        <ul class="list-unstyled sub-menu-wrapper rounded-sm text-capitalize submenu-content d-none">
+                            <li class="submenu-trigger">
+                                <a href="#">
+                                    <span>For school students</span>
+                                    <i class="ri-arrow-right-s-line text-base"></i>
+                                </a>
+                                <ul class="list-unstyled submenu-content sub-menu-wrapper d-none">
+                                    <li>
+                                        <a href="#">Maths</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Phisics</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Chemistry</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Biology</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">English</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Arabic</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Computer Science</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Civics</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Geography</a>
+                                    </li>
+
+                                </ul>
+                            </li>
+                            <hr width="65%" style="color: #00000040">
+                            <li>
+                                <a href="#">
+                                    <span>For kids</span>
+                                    <i class="ri-arrow-right-s-line text-base"></i>
+                                </a>
+                            </li>
+                            <hr width="65%" style="color: #00000040">
+                            <li>
+                                <a href="#">
+                                    <span>Others</span>
+                                    <i class="ri-arrow-right-s-line text-base"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white text-decoration-none">Careers</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white text-decoration-none">News & Blog</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white text-decoration-none">Payments</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="header-action-wrapper">
+                <div class="d-flex flex-column gap-1 text-sm">
+                    <a tel="tel:+974 55555 3456">
+                        <img src="./assets/images/icon-phone.png" alt="contact-number" width="15"
+                            style="margin-top: -3px;">
+                        <span>+974 55555 3456</span>
+                    </a>
+                    <a tel="mailto:info@educare.qa">
+                        <img src="./assets/images/icon-envelop.png" alt="contact-mail" width="15"
+                            style="margin-top: -3px;">
+                        <span>info@educare.qa</span>
+                    </a>
+                </div>
+
+                <button style="
+                        width: 147px;
+                        height: 45px;
+                    " class="text-base bg-white text-color-primary text-capitalize fw-semibold rounded-sm">
+                    Contact us
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Header END -->
+
+    <!-- Hero Section START -->
+
+    <div class="w-full py-custom-md px-custom-sm d-flex hero-main-wrapper">
+        <div class="overlay"></div>
+        <div class="inner-max-width">
+            <div class="hero-heading-slider-wrapper text-color-primary">
+                <h1 class="bricolage-grotesque-font fw-bold text-center active">
+                    Personalized One-to-One
+                    <span class="fw-normal d-block">Tutoring at Our Center</span>
+                </h1>
+                <h1 class="bricolage-grotesque-font fw-bold text-center">
+                    Master IELTS, TOEFL, and
+                    <span class="fw-normal d-block">Beyond with Expert Guidance!</span>
+                </h1>
+                <h1 class="bricolage-grotesque-font fw-bold text-center">
+                    Individual Tuition,
+                    <span class="fw-normal d-block">For all students till 12th grade!</span>
+                </h1>
+
+                <div>
+                    <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center hero-content-section"
+                style="margin-top: 70px;">
+                <div class="w-75" style="
+                        background-image: url(./assets/images/hero-col-left.png);
+                        background-position: bottom;
+                        background-size: contain;
+                        background-repeat: no-repeat;
+                    ">
+                    <img src="./assets/images/hero-col-left-img.png" alt="Teaching Student">
+                </div>
+
+                <div class="w-100 d-flex flex-column align-items-center">
+                    <div>
+                        <button onclick="openFormPopup()" href="#" class="btn-custom-primary">
+                            <div class="back"></div>
+                            <div class="front"></div>
+                            <span>Book a Free Demo Class</span>
+                            <i class="ri-arrow-right-up-line"></i>
+                        </button>
+                    </div>
+
+                    <div class="w-100">
+                        <div class="carriculam-slider-wrapper" style="margin-top: 80px;">
+                            <h2 class="bricolage-grotesque-font text-sm fw-bold text-center" style="
+                                    font-size: 23px;
+                                ">Curriculums we offer:</h2>
+                            <div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-75" style="
+                        background-image: url(./assets/images/hero-col-right.png);
+                        background-position: bottom;
+                        background-size: contain;
+                        background-repeat: no-repeat;
+                    ">
+                    <img src="./assets/images/hero-col-right-img.png" alt="Teaching Student">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-section-last">
+        <div>
+            <div class="icon-item">
+                <img src="./assets/images/icons/user-in-frame.png" alt="Personal Attention">
+                <p>Personal Attention</p>
+            </div>
+            <div class="icon-item">
+                <img src="./assets/images/icons/trophy.png" alt="Growth Mindset">
+                <p>Growth Mindset</p>
+            </div>
+            <div class="icon-item">
+                <img src="./assets/images/icons/user-graduate.png" alt="Skill Development">
+                <p>Skill Development</p>
+            </div>
+            <div class="icon-item">
+                <img src="./assets/images/icons/heart-hand.png" alt="Passionate Teaching">
+                <p>Passionate Teaching</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section END -->
+
+    <!-- About Section START -->
+
+    <div class="py-custom-md px-custom-sm about-section-1">
+        <div class="inner-max-width section-1">
+            <div class="w-100">
+                <h2 class="bricolage-grotesque-font">The Story of <span>Educare</span></h2>
+
+                <div>
+                    <p>At Educare education center, we believe that every student deserves personalized, focused
+                        attention to reach their fullest potential. Our mission is to empower students through
+                        one-on-one tutoring, creating customized learning plans tailored to each individual's unique
+                        needs, strengths, and learning styles.</p>
+
+                    <p>Founded on a passion for education and a commitment to excellence, Educare education center was
+                        established to offer students a supportive and engaging learning environment. Our team of
+                        experienced tutors is dedicated to helping students excel academically while also building
+                        confidence, independence, and a love for learning.</p>
+
+                    <p>We specialize in a wide range of subjects across all grade levels, including math, science,
+                        English, and test preparation. Whether your child needs help catching up, getting ahead, or
+                        preparing for a specific exam, we are here to support their journey.</p>
+                </div>
+
+                <a href="#" class="btn-custom-primary">
+                    <div class="back"></div>
+                    <div class="front"></div>
+                    <span>Read More</span>
+                    <i class="ri-arrow-right-up-line"></i>
+                </a>
+
+            </div>
+            <div>
+                <img src="./assets/images/about-section-image.png" alt="About Us" />
+            </div>
+        </div>
+
+        <div class="inner-max-width section-2">
+            <div class="w-100 grid-item">
+                <div>
+                    <h3>Mission</h3>
+                    <p>To help students succeed with personalized, <b>one-to-one</b> tutoring that builds confidence,
+                        skills, and a
+                        love for learning.
+                    </p>
+                </div>
+                <img src="./assets/images/3d-flag.png" alt="3d flag">
+            </div>
+            <div class="w-100 grid-item">
+                <div>
+                    <h3>Vision</h3>
+                    <p>To be a trusted center where students reach their potential, build confidence, and prepare for a
+                        <b>bright future.</b>
+                    </p>
+                </div>
+                <img src="./assets/images/3d-rocket.png" alt="3d rocket">
+            </div>
+
+            <div class="pointer">
+                <img src="./assets/images/about-section-arrow.png" alt="About Us" />
+            </div>
+        </div>
+    </div>
+
+    <div class="about-section-2">
+        <div class="inner-max-width section-3">
+            <div>
+                <h2 class="bricolage-grotesque-font">Our way of <span>Teaching</span></h2>
+                <ul>
+                    <li>Every teacher at Educare brings passion to their lessons, making learning enjoyable with
+                        engaging activities tailored to inspire and motivate each student.</li>
+                    <li>We focus on creating a supportive environment where individual strengths are recognized, and
+                        personalized attention helps students excel.</li>
+                    <li>Our approach combines innovative teaching methods with real-world applications, ensuring
+                        students not only learn but also understand and apply their knowledge effectively.</li>
+                </ul>
+            </div>
+            <div>
+                <img src="./assets/images/about-section-image-2.jpg" alt="About Us">
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section END -->
+
+    <!-- Program We Offer START -->
+
+    <div class="programs-section py-custom-md px-custom-sm">
+        <h2 class="bricolage-grotesque-font">Programs we offer <span>for Kids</span></h2>
+        <div class="inner-max-width scroller">
+            <div>
+                <div class="outer">
+                    <div class="inner">
+                        <div>
+                            <h3>English Grammar</h3>
+                            <p>Master the building blocks of writing and communication.</p>
+                            <a href="#" class="btn-custom-primary">
+                                <div class="back"></div>
+                                <div class="front"></div>
+                                <span>Read More</span>
+                                <i class="ri-arrow-right-up-line"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <img src="./assets/images/programs-images/image-1.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="outer">
+                    <div class="inner">
+                        <div>
+                            <h3>Craft Classes</h3>
+                            <p>Unleash creativity with hands-on projects and artistic fun.</p>
+                            <a href="#" class="btn-custom-primary">
+                                <div class="back"></div>
+                                <div class="front"></div>
+                                <span>Read More</span>
+                                <i class="ri-arrow-right-up-line"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <img src="./assets/images/programs-images/image-2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="outer">
+                    <div class="inner">
+                        <div>
+                            <h3>Art and Painting</h3>
+                            <p>Express yourself through colors, sketches, and designs</p>
+                            <a href="#" class="btn-custom-primary">
+                                <div class="back"></div>
+                                <div class="front"></div>
+                                <span>Read More</span>
+                                <i class="ri-arrow-right-up-line"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <img src="./assets/images/programs-images/image-3.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="outer">
+                    <div class="inner">
+                        <div>
+                            <h3>English Grammar</h3>
+                            <p>Master the building blocks of writing and communication.</p>
+                            <a href="#" class="btn-custom-primary">
+                                <div class="back"></div>
+                                <div class="front"></div>
+                                <span>Read More</span>
+                                <i class="ri-arrow-right-up-line"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <img src="./assets/images/programs-images/image-1.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Program We Offer END -->
+
+    <!-- Subjects We Teact START -->
+
+    <div class="subjects-section py-custom-md px-custom-sm">
+        <div class="inner-max-width">
+            <h2 class="text-center w-100 bricolage-grotesque-font">Subjects We <span>Teach</span></h2>
+            <a href="#" class="btn-custom-primary">
+                <div class="back"></div>
+                <div class="front"></div>
+                <span>Read More</span>
+                <i class="ri-arrow-right-up-line"></i>
+            </a>
+        </div>
+
+        <div class="inner-max-width carousel">
+            <div class="scroller">
+                <div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-1.svg" alt="Subjects">
+                            <p>Maths</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-2.svg" alt="Subjects">
+                            <p>Physics</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-3.svg" alt="Subjects">
+                            <p>Chemistry</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-4.svg" alt="Subjects">
+                            <p>Biology</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-5.svg" alt="Subjects">
+                            <p>Computer Science</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-6.svg" alt="Subjects">
+                            <p>Maths</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-1.svg" alt="Subjects">
+                            <p>English</p>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <img src="./assets/images/subjects/image-1.svg" alt="Subjects">
+                            <p>Maths</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- Subjects We Teact END -->
+
+    <!-- Map Section START -->
+
+    <div class="students-maps-section py-custom-md">
+        <h2 class="bricolage-grotesque-font text-center">Prepare Your Child for a <span>World of Opportunities with
+                Educare</span></h2>
+        <div class="inner-max-width">
+            <img src="./assets/images/students/student-1.jpg" alt="">
+            <img src="./assets/images/students/student-2.png" alt="">
+            <img src="./assets/images/students/student-3.jpg" alt="">
+            <img src="./assets/images/students/student-4.jpg" alt="">
+            <img src="./assets/images/students/student-5.jpg" alt="">
+            <img src="./assets/images/students/student-6.jpg" alt="">
+            <img src="./assets/images/students/student-7.jpg" alt="">
+            <img src="./assets/images/students/student-8.jpg" alt="">
+            <img src="./assets/images/students/student-9.jpg" alt="">
+            <img src="./assets/images/students/student-10.jpg" alt="">
+            <img src="./assets/images/students/student-11.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="after-map-ribbon">
+        <div>
+            <p>Education is the foundation of greatness; let’s build it together</p>
+            <img src="./assets/images/arabic-symbol.svg" />
+            <p>Learning today, leading tomorrow – the Educare way</p>
+            <img src="./assets/images/arabic-symbol.svg" />
+            <p>Turning dreams into achievements through dedicated guidance</p>
+        </div>
+    </div>
+
+    <!-- Map Section END -->
+
+    <!-- Youtube section START -->
+    <div class="youtube-section py-custom-md px-custom-sm">
+        <div class="inner-max-width">
+            <h2 class="bricolage-grotesque-font text-center">Learn More About <span>Our Space</span></h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/u31qwQUeGuM?si=YgR2d8N6bzVV2-Mi"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+    <!-- Youtube section END -->
+
+    <!-- Master in IELTS START -->
+    <div class="master-section py-custom-md px-custom-sm">
+        <div class="inner-max-width">
+            <h2 class="text-center w-100 bricolage-grotesque-font">Master in <span>IELTS, TOEFL Exams</span></h2>
+            <a href="#" class="btn-custom-primary">
+                <div class="back"></div>
+                <div class="front"></div>
+                <span>Read More</span>
+                <i class="ri-arrow-right-up-line"></i>
+            </a>
+        </div>
+        <div class="carousel inner-max-width">
+            <div class="scroller">
+                <div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="back"></div>
+                            <div class="content">
+                                <img src="./assets/images/master-images/image-1.jpg" alt="master-1">
+                                <h3>IELTS Preparation</h3>
+                                <p>Focus on all four sections: Listening, Reading, Writing, and Speaking.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="back"></div>
+                            <div class="content">
+                                <img src="./assets/images/master-images/image-2.jpg" alt="master-1">
+                                <h3>TOEFL Mastery</h3>
+                                <p>Comprehensive coverage of Reading, Listening, Speaking, and Writing sections.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="back"></div>
+                            <div class="content">
+                                <img src="./assets/images/master-images/image-3.jpg" alt="master-1">
+                                <h3>PTE Academic Course</h3>
+                                <p>Time-saving strategies and practice tests with instant feedback.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="back"></div>
+                            <div class="content">
+                                <img src="./assets/images/master-images/image-4.jpg" alt="master-1">
+                                <h3>IELTS Preparation</h3>
+                                <p>Preparation for high-level English skills in Listening, Speaking, Reading, and Writing.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="back"></div>
+                            <div class="content">
+                                <img src="./assets/images/master-images/image-1.jpg" alt="master-1">
+                                <h3>Cambridge English (CAE)</h3>
+                                <p>Focus on all four sections: Listening, Reading, Writing, and Speaking.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Master in IELTS END -->
+
+    <!-- Testimonial Carousel START -->
+    <div class="testimonial-section py-custom-md px-custom-sm">
+        <h2 class="bricolage-grotesque-font text-center">Hear from our <span>Valuable Parents</span></h2>
+        <div class="inner-max-width">
+            <div class="scroller">
+                <div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="d-flex w-100 justify-content-between align-items-center">
+                                <img src="./assets/images/testimonials/image-1.png" alt="testimonial">
+                                <img src="./assets/images/testimonials/quote.png" alt="Quote" />
+                            </div>
+                            <p>
+                                "Best decision for English tutoring! Educare improved our daughter's skills and
+                                instilled confidence. Recent high scores speak volumes. Thank you, Educare!”
+                            </p>
+                            <div class="d-flex gap-1 justify-content-between w-100">
+                                <div class="d-flex gap-1 align-items-center">
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                </div>
+                                <div>
+                                    <p>Sarah H</p>
+                                    <p>- Accountant</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="d-flex w-100 justify-content-between align-items-center header">
+                                <img src="./assets/images/testimonials/image-2.png" alt="testimonial">
+                                <img src="./assets/images/testimonials/quote.png" alt="Quote" />
+                            </div>
+                            <p>
+                                "Educare’s commitment to 1-on-1 learning transformed our son's understanding of science.
+                                Recent top scores prove Educare delivers results. Grateful for the positive impact!”
+                            </p>
+                            <div class="d-flex gap-1 justify-content-between w-100 footer">
+                                <div class="d-flex gap-1 align-items-center">
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                </div>
+                                <div>
+                                    <p>Ahmed K</p>
+                                    <p>- Engineer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="d-flex w-100 justify-content-between align-items-center">
+                                <img src="./assets/images/testimonials/image-3.png" alt="testimonial">
+                                <img src="./assets/images/testimonials/quote.png" alt="Quote" />
+                            </div>
+                            <p>
+                                "Best decision for English tutoring! Educare improved our daughter's skills and
+                                instilled confidence. Recent high scores speak volumes. Thank you, Educare!”
+                            </p>
+                            <div class="d-flex gap-1 justify-content-between w-100">
+                                <div class="d-flex gap-1 align-items-center">
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                </div>
+                                <div>
+                                    <p>Sarah H</p>
+                                    <p>- Accountant</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="outter">
+                        <div class="inner">
+                            <div class="d-flex w-100 justify-content-between align-items-center">
+                                <img src="./assets/images/testimonials/image-1.png" alt="testimonial">
+                                <img src="./assets/images/testimonials/quote.png" alt="Quote" />
+                            </div>
+                            <p>
+                                "Best decision for English tutoring! Educare improved our daughter's skills and
+                                instilled confidence. Recent high scores speak volumes. Thank you, Educare!”
+                            </p>
+                            <div class="d-flex gap-1 justify-content-between w-100">
+                                <div class="d-flex gap-1 align-items-center">
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                    <i class="ri-star-s-fill"></i>
+                                </div>
+                                <div>
+                                    <p>Sarah H</p>
+                                    <p>- Accountant</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial Carousel END -->
+
+    <!-- Faqs Section START -->
+    <div class="faq-section py-custom-md px-custom-sm">
+        <h2 class="bricolage-grotesque-font text-center">Frequently asked <span>Questions</span></h2>
+        <div class="inner-max-width">
+            <div class="single-item">
+                <button>What subjects do you offer tutoring in?</button>
+                <div class="content active">
+                    <p>We offer tutoring in a wide range of subjects including Math, Science, English, Reading, History,
+                        and many more. We also provide specialized test preparation for standardized tests such as the
+                        SAT, ACT, and AP exams.</p>
+                </div>
+            </div>
+            <div class="single-item">
+                <button>What ages or grade levels do you tutor?</button>
+                <div class="content">
+                    <p>We offer tutoring in a wide range of subjects including Math, Science, English, Reading, History,
+                        and many more. We also provide specialized test preparation for standardized tests such as the
+                        SAT, ACT, and AP exams.</p>
+                </div>
+            </div>
+            <div class="single-item">
+                <button>Is tutoring one-on-one or in groups?</button>
+                <div class="content">
+                    <p>We offer tutoring in a wide range of subjects including Math, Science, English, Reading, History,
+                        and many more. We also provide specialized test preparation for standardized tests such as the
+                        SAT, ACT, and AP exams.</p>
+                </div>
+            </div>
+            <div class="single-item">
+                <button> Can sessions take place at our home?</button>
+                <div class="content">
+                    <p>We offer tutoring in a wide range of subjects including Math, Science, English, Reading, History,
+                        and many more. We also provide specialized test preparation for standardized tests such as the
+                        SAT, ACT, and AP exams.</p>
+                </div>
+            </div>
+            <div class="single-item">
+                <button>What is the duration and frequency of each tutoring session?</button>
+                <div class="content">
+                    <p>We offer tutoring in a wide range of subjects including Math, Science, English, Reading, History,
+                        and many more. We also provide specialized test preparation for standardized tests such as the
+                        SAT, ACT, and AP exams.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Faqs Section END -->
+
+    <footer class="py-custom-md px-custom-sm">
+        <div class="inner-max-width footer-content">
+            <div class="left">
+                <div class="d-flex justify-content-start align-items-center gap-3">
+                    <img src="./assets/images/logo.png" alt="Logo">
+                    <p class="bricolage-grotesque-font fs-3 fw-bold m-0">Educare</p>
+                </div>
+            </div>
+            <div class="right">
+                <div class="clo-1 clo">
+                    <h2>Navigation</h2>
+                    <ul>
+                        <li>
+                            <a href="#">Home</a>
+                        </li>
+                        <li>
+                            <a href="#">About</a>
+                        </li>
+                        <li>
+                            <a href="#">Curriculum</a>
+                        </li>
+                        <li>
+                            <a href="#">Career</a>
+                        </li>
+                        <li>
+                            <a href="#">Blogs</a>
+                        </li>
+                        <li>
+                            <a href="#">Contact us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="clo-2 clo">
+                    <h2>Contact info</h2>
+                    <ul>
+                        <li>
+                            <a href="mailto:educare@gmail.com">educare@gmail.com</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@educare.com">info@educare.com</a>
+                        </li>
+                        <li>
+                            <a href="tel:+974 4412 3456">+974 4412 3456</a>
+                        </li>
+                        <li>
+                            <a href="tel:+974 5534 7890">+974 5534 7890</a>
+                        </li>
+                    </ul>
+
+                    <div class="social-icons">
+                        <a href="#">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#">
+                            <i class="ri-youtube-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="clo-3 clo">
+                    <div>
+                        <img src="./assets/images/map-2.svg" />
+                        <div>
+                            <h2>Office Address</h2>
+                            <p>EducareEducation Center Building 45, Al Sadd Street, Doha, Qatar</p>
+
+                            <a href="#">View Map</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="inner-max-width footer-widget">
+            <div class="inner">
+                <div class="left">
+                    <p>© 2024 educare</p>
+                </div>
+                <div class="center">
+                    <p><span>Designed By</span> Noviindus Technologies</p>
+                </div>
+                <div class="d-flex justify-content-between gap-4 align-items-center right">
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="popup-overlay">
+        <div class="popup-wrapper">
+
+            <button
+                class="close"
+                onclick="closeFormPopup()"
+            >
+                <i class="ri-close-large-line"></i>
+            </button>
+
+            <h2>Book a Free Demo Class</h2>
+            <p>Book a Free Demo Class</p>
+
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div>
+                <label for="mail">Email ID</label>
+                <input type="email" id="mail">
+            </div>
+
+            <div>
+                <select name="carriculum-syllabus">
+                    <option value="">Choose your curriculum syllabus</option>
+                    <option value="">Option 1</option>
+                    <option value="">Option 2</option>
+                    <option value="">Option 3</option>
+                </select>
+            </div>
+
+            <div>
+                <select name="Choose your class">
+                    <option value="">Choose your class</option>
+                    <option value="">Option 1</option>
+                    <option value="">Option 2</option>
+                    <option value="">Option 3</option>
+                </select>
+            </div>
+
+            <div>
+                <select name="Choose your course">
+                    <option value="">Choose your course</option>
+                    <option value="">Option 1</option>
+                    <option value="">Option 2</option>
+                    <option value="">Option 3</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="message"></label>
+                <textarea id="message"></textarea>
+            </div>
+
+            <button class="submit">
+                Submit
+            </button>
+        </div>
+    </div>
+
+    <a
+        href="#"
+        class="whatsapp-float-btn"
+    >
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="./assets/js/header.js"></script>
+    <script src="./assets/js/hero-section.js"></script>
+    <script src="./assets/js/faq-section.js"></script>
+    <script src="./assets/js/carousel.js"></script>
+    <script src="./assets/js/popup.js"></script>
+
+</body>
+
+</html>

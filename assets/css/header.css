@@ -1,0 +1,118 @@
+
+.header-action-wrapper {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (max-width: 767px) {
+    .header-action-wrapper {
+        display: none;
+    }
+}
+
+.sub-menu-wrapper {
+    background-color: var(--color-primary-transperant);
+    color: #655945;
+    position: absolute;
+    top: 60px;
+    left: -20px;
+    box-shadow: 0px 2px 13px -1px #00000020;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+.sub-menu-wrapper > li {
+    width: 100%;
+    position: relative;
+}
+
+.sub-menu-wrapper > li:first-child > a {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.sub-menu-wrapper > li:last-child > a {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.sub-menu-wrapper > li > a {
+    color: #655945;
+    text-decoration: none;
+    min-width: max-content;
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.sub-menu-wrapper > li > a:hover {
+    background-color: var(--color-primary) !important;
+    color: white;
+}
+
+.sub-menu-wrapper > li > a > i {
+    display: inline-flex;
+}
+
+.submenu-content {
+    z-index: 999;
+}
+
+.sub-menu-wrapper > li > ul {
+    position: absolute;
+    top: 0;
+    left: 212px;
+}
+
+.mobile-menu-toggle {
+    font-size: 35px;
+    background: transparent;
+    border: none;
+    color: white;
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .for-mobile-menu {
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        z-index: 9999;
+        background-color: var(--color-primary);
+        padding: 20px;
+        width: 100%;
+        display: none;
+    }
+
+    .for-mobile-menu.active {
+        display: flex !important;
+    }
+
+    .for-mobile-menu > li > ul {
+        position: static;
+    }
+
+    .sub-menu-wrapper > li > ul {
+        position: static;
+    }
+}

@@ -1,0 +1,90 @@
+.subjects-section {
+    background-color: #F9F7F4;
+    position: relative;
+}
+
+.subjects-section>button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    color: white;
+}
+
+.subjects-section>button.next {
+    right: 60px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+.subjects-section>button.prev {
+    left: 60px;
+    top: 60%;
+    transform: translateY(-50%);
+}s
+
+.subjects-section h2 {
+    font-weight: 400;
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+.subjects-section h2>span {
+    font-weight: 800;
+}
+
+.subjects-section>.carousel>.scroller {
+    overflow: hidden;
+}
+
+.subjects-section>.carousel>.scroller>div {
+    display: flex;
+    width: 100%;
+}
+
+.subjects-section>.carousel>.scroller>div>div.outter {
+    padding: 20px;
+    flex: 0 0 16.6666%;
+    width: 16.666%;
+    padding: 15px;
+}
+
+@media (max-width: 500px) {
+    .subjects-section>.carousel>.scroller>div>div.outter {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+}
+
+.subjects-section>.carousel>.scroller>div>div.outter>.inner {
+    padding: 10px;
+    background-color: var(--color-primary-transperant);
+    border-radius: 10px;
+}
+
+.subjects-section>.carousel>.scroller>div>div.outter>.inner>img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.subjects-section>.carousel>.scroller>div>div.outter>.inner>p {
+    text-align: center;
+    color: var(--color-primary);
+    margin: 0;
+    padding-top: 10px;
+    font-size: 24;
+    font-weight: 500;
+}
+
+.subjects-section > div:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 500px) {
+    .subjects-section > div:first-child {
+        flex-direction: column;
+        gap: 25px;
+    }
+}

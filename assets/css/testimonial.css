@@ -1,0 +1,87 @@
+.testimonial-section {
+    position: relative;
+}
+
+.testimonial-section h2 {
+    font-size: 42px;
+    font-weight: 400;
+    color: #655945;
+    margin-bottom: 30px;
+}
+
+.testimonial-section>button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    color: var(--color-primary);
+    z-index: 999;
+}
+
+.testimonial-section>button.next {
+    right: 60px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+.testimonial-section>button.prev {
+    left: 60px;
+    top: 60%;
+    transform: translateY(-50%);
+}
+
+.testimonial-section h2>span {
+    font-weight: 800;
+}
+
+.testimonial-section>div>.scroller {
+    overflow: hidden;
+    width: 100%;
+}
+
+.testimonial-section>div>.scroller>div {
+    display: flex;
+    width: 100%;
+}
+
+.testimonial-section>div>.scroller>div>.outter {
+    flex: 0 0 33.33%;
+    width: 33.33%;
+    padding: 15px;
+}
+
+@media (max-width: 500px) {
+    .testimonial-section>div>.scroller>div>.outter {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+}
+
+.testimonial-section>div>.scroller>div>.outter>.inner {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 2px solid #00000010;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.testimonial-section>div>.scroller>div>.outter>.inner p {
+    margin: 0;
+}
+
+.testimonial-section>div>.scroller>div>.outter>.inner>.footer p {
+    text-align: right;
+}
+
+.testimonial-section>div>.scroller>div>.outter>.inner .footer p:last-child {
+    text-align: right;
+}
+
+.testimonial-section>div>.scroller>div>.outter>.inner>div.header>img:first-child {
+    width: 70px;
+}
+
+.testimonial-section>div>.scroller>div>.outter>.inner>div.header>img:last-child {
+    width: 50px;
+}
